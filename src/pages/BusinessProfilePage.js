@@ -16,6 +16,7 @@ import { t } from '../i18n';
 import Button from '../components/common/Button';
 import EmptyState from '../components/common/EmptyState';
 import { readStorage } from '../utils/storage';
+import { publicUrl } from '../utils/publicUrl';
 import styles from './BusinessProfilePage.module.css';
 
 function openStreetMapUrl(business) {
@@ -81,7 +82,7 @@ export default function BusinessProfilePage() {
   return (
     <div className={styles.page}>
       <section className={styles.hero}>
-        <img src={business.image || '/assets/images/service-placeholder.svg'} alt={business.name} />
+        <img src={business.image || publicUrl('/assets/images/service-placeholder.svg')} alt={business.name} />
         <div className={styles.overlay}>
           <div>
             <span>{business.type}</span>

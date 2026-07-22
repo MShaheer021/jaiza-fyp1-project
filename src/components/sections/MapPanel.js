@@ -10,6 +10,7 @@ import {
   osmPlaceCategory,
   osmPlaceType,
 } from '../../utils/placeFilters';
+import { hashRoute, publicUrl } from '../../utils/publicUrl';
 import styles from './MapPanel.module.css';
 
 const overpassEndpoints = [
@@ -142,7 +143,7 @@ function normalizePlaces(elements = []) {
       verified: false,
       trust: 70,
       description: `${name} is an OpenStreetMap place listing in the ${osmPlaceCategory(tags)} category. Details come from open map data and may need owner verification on Jaiza.`,
-      image: '/assets/images/service-placeholder.svg',
+      image: publicUrl('/assets/images/service-placeholder.svg'),
     });
     return places;
   }, []).slice(0, maxPublicPlaces);
@@ -372,7 +373,7 @@ export default function MapPanel({
       <strong>${escapeHtml(place.name)}</strong><br/>
       ${escapeHtml(place.type)}<br/>
       <small>${escapeHtml(place.category)} from ${escapeHtml(place.source || 'OpenStreetMap')}</small><br/>
-      <a href="/business/${escapeHtml(place.id)}">View profile</a>
+      <a href="${hashRoute(`/business/${escapeHtml(place.id)}`)}">View profile</a>
     `));
   }, [filteredOpenPlaces, mapReady]);
 
@@ -433,7 +434,7 @@ export default function MapPanel({
       <strong>${escapeHtml(language === 'ur' ? business.urdu : business.name)}</strong><br/>
       ${escapeHtml(business.category || business.type)}<br/>
       ${escapeHtml(business.rating || 0)} rating - ${escapeHtml(business.distance || 0)} km away<br/>
-      <a href="/business/${escapeHtml(business.id)}">View profile</a>
+      <a href="${hashRoute(`/business/${escapeHtml(business.id)}`)}">View profile</a>
     `));
 
     if (!hasFittedRef.current && visibleBusinesses.length) {

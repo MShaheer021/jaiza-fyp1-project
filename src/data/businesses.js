@@ -1,3 +1,5 @@
+import { publicUrl } from '../utils/publicUrl';
+
 export const seedBusinesses = [
   {
     id: 'al-kareem',
@@ -18,7 +20,7 @@ export const seedBusinesses = [
     phone: '+92 42 3587 1234',
     price: 'RsRs',
     description: 'Authentic Lahori cuisine, slow-cooked specialties, fresh naan and a welcoming family atmosphere.',
-    image: '/assets/images/restaurant-placeholder.svg',
+    image: publicUrl('/assets/images/restaurant-placeholder.svg'),
     hours: '11:00 AM - 11:00 PM',
   },
   {
@@ -39,7 +41,7 @@ export const seedBusinesses = [
     phone: '+92 300 1112233',
     price: 'RsRsRs',
     description: 'Modern salon services, bridal styling, skincare and spa treatments.',
-    image: '/assets/images/salon-placeholder.svg',
+    image: publicUrl('/assets/images/salon-placeholder.svg'),
     hours: '10:00 AM - 9:00 PM',
   },
   {
@@ -60,7 +62,7 @@ export const seedBusinesses = [
     phone: '+92 321 5550199',
     price: 'RsRs',
     description: 'Residential and commercial plumbing repairs with same-day service.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '8:00 AM - 7:00 PM',
   },
   {
@@ -81,7 +83,7 @@ export const seedBusinesses = [
     phone: '+92 333 1007002',
     price: 'RsRs',
     description: 'Certified electricians for home wiring, UPS, solar and emergency repairs.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '9:00 AM - 8:00 PM',
   },
   {
@@ -103,7 +105,7 @@ export const seedBusinesses = [
     phone: '+92 42 3571 2730',
     price: 'RsRsRs',
     description: 'Contemporary cafe serving pasta, steaks and desserts.',
-    image: '/assets/images/restaurant-placeholder.svg',
+    image: publicUrl('/assets/images/restaurant-placeholder.svg'),
     hours: '12:00 PM - 12:00 AM',
   },
   {
@@ -124,7 +126,7 @@ export const seedBusinesses = [
     phone: '+92 305 7771221',
     price: 'RsRs',
     description: 'Experienced home and online tutors for school and college students.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '3:00 PM - 9:00 PM',
   },
   {
@@ -145,7 +147,7 @@ export const seedBusinesses = [
     phone: '+92 300 4488122',
     price: 'RsRs',
     description: 'Phones, accessories, repairs and warranty-backed mobile services.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '11:00 AM - 10:00 PM',
   },
   {
@@ -166,7 +168,7 @@ export const seedBusinesses = [
     phone: '+92 42 3578 4455',
     price: 'RsRs',
     description: 'Medicine, wellness products, delivery and basic health support.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '24 hours',
   },
   {
@@ -187,7 +189,7 @@ export const seedBusinesses = [
     phone: '+92 322 4448800',
     price: 'RsRs',
     description: 'Oil change, tuning, diagnostics, AC repair and emergency workshop support.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '9:00 AM - 8:30 PM',
   },
   {
@@ -208,7 +210,7 @@ export const seedBusinesses = [
     phone: '+92 301 6662210',
     price: 'RsRs',
     description: 'Veterinary checkups, vaccination, grooming and pet nutrition advice.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '10:00 AM - 7:00 PM',
   },
   {
@@ -229,7 +231,7 @@ export const seedBusinesses = [
     phone: '+92 311 9012233',
     price: 'RsRsRs',
     description: 'Ready-to-wear clothing, seasonal collections and alterations.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '12:00 PM - 11:00 PM',
   },
   {
@@ -250,7 +252,7 @@ export const seedBusinesses = [
     phone: '+92 333 7812345',
     price: 'Rs',
     description: 'Business cards, signage, photocopy, binding and urgent digital printing.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '9:30 AM - 9:30 PM',
   },
   {
@@ -271,7 +273,7 @@ export const seedBusinesses = [
     phone: '+92 42 3742 5570',
     price: 'RsRsRs',
     description: 'Dental checkups, scaling, fillings, braces consultation and cosmetic dentistry.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '10:00 AM - 8:00 PM',
   },
   {
@@ -292,7 +294,7 @@ export const seedBusinesses = [
     phone: '+92 42 3575 8801',
     price: 'RsRsRs',
     description: 'Tax support, account opening guidance and small business finance advice.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '9:00 AM - 5:00 PM',
   },
   {
@@ -313,7 +315,7 @@ export const seedBusinesses = [
     phone: '+92 321 7776633',
     price: 'RsRsRs',
     description: 'Wedding decor, birthdays, corporate events, catering coordination and photography.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '11:00 AM - 8:00 PM',
   },
   {
@@ -334,7 +336,7 @@ export const seedBusinesses = [
     phone: '+92 300 2233440',
     price: 'RsRsRs',
     description: 'Residential rentals, commercial listings, plot files and property valuation.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '10:00 AM - 7:00 PM',
   },
   {
@@ -355,7 +357,7 @@ export const seedBusinesses = [
     phone: '+92 42 3576 4431',
     price: 'Rs',
     description: 'School books, office stationery, art supplies and printing essentials.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '10:00 AM - 10:00 PM',
   },
   {
@@ -376,7 +378,7 @@ export const seedBusinesses = [
     phone: '+92 42 3630 2201',
     price: 'RsRsRs',
     description: 'Business rooms, family stays, airport pickup and central Lahore access.',
-    image: '/assets/images/service-placeholder.svg',
+    image: publicUrl('/assets/images/service-placeholder.svg'),
     hours: '24 hours',
   },
 ];

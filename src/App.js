@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter } from 'react-router-dom';
+import { HashRouter } from 'react-router-dom';
 import AppRoutes from './routes/AppRoutes';
 import { AppProvider } from './context/AppContext';
 import ScrollToTop from './components/common/ScrollToTop';
@@ -19,7 +19,7 @@ export default function App() {
     link.type = 'image/png';
     link.href = logoFavicon;
   }, []);
-  return <BrowserRouter>
+  return <HashRouter>
       <AppProvider>
         <div className={styles.app}>
           <ScrollToTop />
@@ -28,5 +28,5 @@ export default function App() {
           <ToastCenter />
         </div>
       </AppProvider>
-    </BrowserRouter>;
+    </HashRouter>;
 }

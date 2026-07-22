@@ -396,21 +396,117 @@
 }
 @media(max-width:900px){
   .map{
-    height:560px;
-    min-height:560px;
-    border-left:0
+    display:flex;
+    flex-direction:column;
+    height:auto;
+    min-height:0;
+    overflow:visible;
+    border-left:0;
+    border-bottom:1px solid var(--color-border)
   }
   .mapCanvas{
-    height:100%;
-    min-height:100%
+    position:relative;
+    inset:auto;
+    order:1;
+    height:min(62svh,480px);
+    min-height:390px;
+    z-index:1
   }
   .mapControls{
-    right:.5rem;
-    left:.5rem;
-    width:auto
+    position:relative;
+    order:2;
+    right:auto;
+    left:auto;
+    top:auto;
+    width:auto;
+    max-height:none;
+    overflow:visible;
+    margin:.75rem;
+    padding:.75rem;
+    gap:.55rem;
+    border-radius:12px;
+    scrollbar-width:thin;
+    scrollbar-color:var(--color-border) transparent
+  }
+  .mapControls::-webkit-scrollbar{
+    width:6px
+  }
+  .mapControls::-webkit-scrollbar-thumb{
+    background:var(--color-border);
+    border-radius:999px
+  }
+  .controlHeader{
+    gap:.5rem
+  }
+  .controlHeader small{
+    font-size:.76rem;
+    line-height:1.25
+  }
+  .locationSearch{
+    grid-template-columns:1fr 36px
+  }
+  .radiusControls{
+    gap:.45rem
+  }
+  .radiusButtons{
+    gap:.35rem
+  }
+  .radiusControls button,.gpsControls button{
+    border-radius:12px;
+    padding:.42rem .58rem;
+    font-size:.78rem
+  }
+  .customRadius input{
+    width:82px;
+    padding:.44rem .6rem
   }
   .legend{
-    left:.5rem;
-    bottom:.5rem
+    position:relative;
+    order:3;
+    left:auto;
+    right:auto;
+    bottom:auto;
+    width:auto;
+    margin:0 .75rem .75rem;
+    flex-direction:row;
+    justify-content:space-between;
+    gap:.45rem;
+    padding:.58rem .65rem;
+    font-size:.72rem
+  }
+  :global(.leaflet-control-zoom){
+    margin-right:.65rem;
+    margin-bottom:.65rem
+  }
+  :global(.leaflet-control-scale){
+    display:none
+  }
+  :global(.leaflet-popup-content){
+    min-width:150px;
+    max-width:220px
+  }
+}
+@media(max-width:560px){
+  .mapCanvas{
+    height:min(58svh,430px);
+    min-height:340px
+  }
+  .mapControls{
+    padding:.65rem
+  }
+  .controlHeader small{
+    display:none
+  }
+  .legend span{
+    gap:.32rem
+  }
+}
+@media(max-width:380px){
+  .mapCanvas{
+    min-height:320px
+  }
+  .legend{
+    font-size:.66rem;
+    padding:.5rem
   }
 }

@@ -1292,3 +1292,97 @@
     flex:1 1 140px
   }
 }
+@media(max-width:700px){
+  .shell>aside{
+    padding:1rem;
+    gap:1rem;
+    border-bottom:1px solid var(--color-border)
+  }
+  .shell nav{
+    display:flex;
+    gap:.5rem;
+    margin-top:.75rem;
+    overflow-x:auto;
+    padding-bottom:.15rem
+  }
+  .shell nav a,.shell nav span{
+    flex:0 0 auto;
+    white-space:nowrap;
+    padding:.68rem .78rem
+  }
+  .shell aside footer{
+    margin-top:0
+  }
+  .shell main>header{
+    padding:1rem
+  }
+  .shell h1{
+    font-size:1.45rem;
+    line-height:1.2
+  }
+  .adminHeaderActions,.adminHeaderActions button{
+    width:100%
+  }
+  .adminHeaderActions{
+    align-items:stretch
+  }
+  .adminThemeButton{
+    width:44px
+  }
+  .tableWrap{
+    margin:0 1rem 1rem;
+    border-radius:14px
+  }
+  .reportsPage,.userPage,.settingsPage{
+    padding:1rem
+  }
+  .reportIntro,.reportSectionHeader,.detailPanel>div:first-child{
+    align-items:flex-start;
+    flex-direction:column
+  }
+  .reportActions,.reportActions button,.reportSectionHeader button,.detailPanel>div:first-child button{
+    width:100%
+  }
+  .reportFilters,.reportCards,.reportGrid{
+    grid-template-columns:1fr
+  }
+  .dashboardHero,.queueHero,.settingsHero{
+    padding:1rem
+  }
+  .dashboardHeroScore{
+    width:100%;
+    min-width:0
+  }
+  .queueSearch{
+    width:100%
+  }
+  .queueSearch input{
+    min-width:0
+  }
+  .reviewMeta span{
+    max-width:100%;
+    white-space:normal
+  }
+  .userCards{
+    grid-template-columns:1fr
+  }
+  .userToolbar{
+    grid-template-columns:1fr
+  }
+  .userModal{
+    max-height:calc(100svh - 1.5rem);
+    padding:1rem
+  }
+  .userModal header{
+    flex-direction:column
+  }
+  .userModal header button{
+    width:100%
+  }
+  .settingsHeroStats article{
+    min-width:0
+  }
+  .settingsSaveBar{
+    position:static
+  }
+}

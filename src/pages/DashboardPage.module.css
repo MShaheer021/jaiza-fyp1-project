@@ -826,6 +826,22 @@
   .page,.ownerPage{
     padding:1rem
   }
+  .page h1,.ownerHeader h1{
+    font-size:1.45rem;
+    line-height:1.2
+  }
+  .userIntro{
+    align-items:flex-start
+  }
+  .avatar{
+    width:52px;
+    height:52px;
+    font-size:1.35rem;
+    flex:0 0 auto
+  }
+  .userOverview,.panel,.ownerPanel,.verificationPanel,.reportPanel{
+    padding:1rem
+  }
   .preferencePanel{
     padding:1rem
   }
@@ -857,9 +873,31 @@
   .sectionHead>div:last-child{
     width:100%
   }
-  .sectionHead button{
+  .sectionHead button,.ownerHeaderActions button,.ownerHeaderActions a,.actionRow button,.actionRow a{
     width:100%;
     margin:.2rem 0!important
+  }
+  .ownerSectionBar{
+    align-items:stretch;
+    flex-direction:column
+  }
+  .ownerSectionBar button{
+    width:100%
+  }
+  .filterChips button,.templateRow button{
+    flex:1 1 120px;
+    justify-content:center
+  }
+  .reviewStack article>div:last-child button{
+    width:100%;
+    margin:.25rem 0!important
+  }
+  .hoursList>div{
+    gap:.5rem
+  }
+  .privacyActions button{
+    width:100%;
+    margin:.25rem 0!important
   }
 }
 .ownerWorkspace{
@@ -1025,14 +1063,24 @@
 }
 @media(max-width:850px){
   .ownerWorkspace{
-    grid-template-columns:180px minmax(0,1fr);
-    overflow:auto
+    grid-template-columns:1fr;
+    overflow:visible
   }
   .ownerSideMenu{
     position:sticky;
-    left:0;
-    top:1rem;
-    max-height:calc(100vh - 2rem)
+    top:0;
+    z-index:5;
+    display:flex;
+    max-height:none;
+    overflow-x:auto;
+    overflow-y:hidden;
+    overscroll-behavior:auto;
+    scrollbar-gutter:auto
+  }
+  .ownerSideMenu button{
+    width:auto;
+    flex:0 0 auto;
+    white-space:nowrap
   }
   .verificationGrid,.reportCards,.reportBreakdown{
     grid-template-columns:1fr

@@ -275,6 +275,7 @@ export default function MapPanel({
     let cancelled = false;
     let resizeObserver;
     let resizeHandler;
+    let viewportHandler;
     const mapNode = mapElement.current;
 
     if (!mapNode || mapRef.current) return undefined;
@@ -326,6 +327,12 @@ export default function MapPanel({
         resizeHandler = refreshMapSize;
         window.addEventListener('resize', resizeHandler);
       }
+      viewportHandler = () => {
+        window.setTimeout(refreshMapSize, 120);
+        window.setTimeout(refreshMapSize, 420);
+      };
+      window.addEventListener('resize', viewportHandler);
+      window.addEventListener('orientationchange', viewportHandler);
     } catch (error) {
       setMapError('Leaflet map could not initialize. Reload the page and try again.');
       setPlacesStatus('Map unavailable');
@@ -337,6 +344,10 @@ export default function MapPanel({
       activeGpsCleanupRef.current?.();
       if (resizeObserver) resizeObserver.disconnect();
       if (resizeHandler) window.removeEventListener('resize', resizeHandler);
+      if (viewportHandler) {
+        window.removeEventListener('resize', viewportHandler);
+        window.removeEventListener('orientationchange', viewportHandler);
+      }
       businessMarkersRef.current.forEach(marker => marker.remove());
       publicMarkersRef.current.forEach(marker => marker.remove());
       radiusRef.current?.remove();

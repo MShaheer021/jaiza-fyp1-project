@@ -1,0 +1,179 @@
+.page{
+  min-height:calc(100vh - 76px);
+  padding:2rem clamp(1rem,5vw,5rem);
+  background:var(--color-bg);
+  display:grid;
+  place-items:start center
+}
+.card{
+  width:min(980px,100%);
+  border:1px solid var(--color-border);
+  border-radius:14px;
+  background:var(--color-surface);
+  padding:1.5rem;
+  display:grid;
+  gap:1.3rem
+}
+.card header span{
+  color:var(--color-primary);
+  font-weight:900;
+  display:inline-flex;
+  align-items:center;
+  gap:.45rem
+}
+.card h1,.card h2{
+  margin:.25rem 0
+}
+.card p{
+  color:var(--color-muted);
+  margin:.25rem 0 0
+}
+.sectionLabel{
+  display:inline-flex;
+  align-items:center;
+  width:max-content;
+  border:1px solid var(--color-border);
+  border-radius:999px;
+  background:var(--color-surface-muted);
+  color:var(--color-primary);
+  padding:.3rem .65rem;
+  font-size:.74rem;
+  font-weight:900;
+  text-transform:uppercase;
+  letter-spacing:.04em
+}
+.mainCategorySection,.subcategorySection,.foodCuisineSection{
+  border:1px solid var(--color-border);
+  border-radius:14px;
+  padding:1.1rem;
+  background:var(--color-surface)
+}
+.mainCategorySection{
+  border-left:5px solid var(--color-primary)
+}
+.subcategorySection{
+  border-left:5px solid #16a34a
+}
+.foodCuisineSection{
+  border-left:5px solid #f59e0b
+}
+.mainCategoryGrid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:.75rem;
+  margin-top:.9rem
+}
+.mainCategoryGrid button{
+  min-height:64px;
+  border:1px solid var(--color-border);
+  border-radius:10px;
+  background:var(--color-surface-muted);
+  color:var(--color-text);
+  padding:.75rem .85rem;
+  font-weight:900;
+  text-align:left;
+  cursor:pointer
+}
+.mainCategoryGrid button:hover,.mainCategoryGrid .activeChip{
+  border-color:var(--color-primary)!important;
+  color:var(--color-primary)!important;
+  background:var(--color-surface)!important
+}
+.chipGrid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:.65rem;
+  margin-top:.75rem
+}
+.chipGrid button{
+  border:1px solid var(--color-border);
+  border-radius:999px;
+  background:var(--color-surface);
+  color:var(--color-text);
+  padding:.65rem .9rem;
+  font-weight:850;
+  cursor:pointer
+}
+.chipGrid button:hover,.activeChip{
+  border-color:var(--color-primary)!important;
+  color:var(--color-primary)!important;
+  background:var(--color-surface-muted)!important
+}
+.subcategoryGroups{
+  display:grid;
+  gap:1rem;
+  margin-top:.85rem
+}
+.subcategoryGroups article{
+  border:1px solid rgba(22,163,74,.32);
+  border-radius:12px;
+  background:var(--color-surface);
+  padding:1rem
+}
+.subcategoryGroups h3{
+  margin:0;
+  color:#15803d;
+  font-size:1rem;
+  padding-bottom:.6rem;
+  border-bottom:1px solid var(--color-border)
+}
+.groupCounter{
+  margin:.55rem 0 0!important;
+  color:var(--color-muted);
+  font-size:.82rem;
+  font-weight:850
+}
+.subcategoryGroups .chipGrid{
+  margin-top:.75rem
+}
+.formGrid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:.9rem;
+  margin-top:.8rem
+}
+.formGrid label{
+  display:grid;
+  gap:.4rem;
+  color:var(--color-muted);
+  font-weight:850
+}
+.formGrid input,.formGrid select{
+  width:100%;
+  border:1px solid var(--color-border);
+  border-radius:10px;
+  background:var(--color-input);
+  color:var(--color-text);
+  padding:.75rem .85rem
+}
+.inlineCheck{
+  min-height:48px;
+  display:flex!important;
+  align-items:center;
+  gap:.55rem;
+  color:var(--color-text)!important
+}
+.inlineCheck input{
+  width:18px;
+  height:18px;
+  accent-color:var(--color-primary)
+}
+.actions{
+  display:flex;
+  justify-content:flex-end;
+  gap:.7rem;
+  flex-wrap:wrap;
+  border-top:1px solid var(--color-border);
+  padding-top:1rem
+}
+@media(max-width:720px){
+  .card{
+    padding:1rem
+  }
+  .formGrid,.mainCategoryGrid{
+    grid-template-columns:1fr
+  }
+  .actions button{
+    width:100%
+  }
+}

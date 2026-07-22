@@ -1,0 +1,12 @@
+.page{
+  min-height:65vh;
+  display:grid;
+  place-content:center;
+  text-align:center;
+  padding:2rem;
+  gap:1rem
+}
+.page p{
+  color:var(--color-muted);
+  max-width:650px
+}

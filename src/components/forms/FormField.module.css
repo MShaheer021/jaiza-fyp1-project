@@ -1,0 +1,29 @@
+.field{
+  display:flex;
+  flex-direction:column;
+  gap:.45rem
+}
+.field label{
+  font-weight:800
+}
+.field label span,.field small{
+  color:#d92d20
+}
+.field input,.field select,.field textarea{
+  width:100%;
+  padding:.9rem 1rem;
+  border:1px solid var(--color-border);
+  border-radius:13px;
+  background:var(--color-input);
+  color:var(--color-text);
+  transition:border var(--transition),box-shadow var(--transition)
+}
+.field input:focus,.field select:focus,.field textarea:focus{
+  border-color:var(--color-primary);
+  box-shadow:0 0 0 4px rgba(255,79,0,.1);
+  outline:0
+}
+.field textarea{
+  min-height:130px;
+  resize:vertical
+}

@@ -1,0 +1,46 @@
+.button{
+  border:0;
+  border-radius:14px;
+  padding:.78rem 1.1rem;
+  font-weight:800;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:.45rem;
+  transition:transform var(--transition),box-shadow var(--transition),background var(--transition);
+  cursor:pointer
+}
+.button:hover{
+  transform:translateY(-2px)
+}
+.button:disabled{
+  opacity:.55;
+  cursor:not-allowed;
+  transform:none
+}
+.primary{
+  background:var(--color-primary);
+  color:white;
+  box-shadow:0 8px 20px rgba(255,79,0,.22)
+}
+.outline{
+  background:var(--color-surface);
+  color:var(--color-primary);
+  border:1px solid var(--color-border)
+}
+.dark{
+  background:var(--color-secondary);
+  color:white
+}
+.success{
+  background:var(--color-success-bg);
+  color:#087a5c
+}
+.danger{
+  background:var(--color-danger-bg);
+  color:#c53030
+}
+.ghost{
+  background:var(--color-ghost-surface);
+  color:var(--color-secondary)
+}

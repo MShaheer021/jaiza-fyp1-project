@@ -1,0 +1,14 @@
+.empty{
+  text-align:center;
+  padding:3rem 1rem;
+  border:1px dashed var(--color-border);
+  border-radius:var(--radius-lg);
+  background:var(--color-surface)
+}
+.empty>div{
+  font-size:2rem;
+  color:var(--color-primary)
+}
+.empty p{
+  color:var(--color-muted)
+}
